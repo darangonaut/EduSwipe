@@ -34,7 +34,7 @@ npm run lint     # ESLint
 | Styling | Tailwind CSS v4 |
 | Swipe | Swiper.js (Mousewheel + Keyboard) |
 | Offline | vite-plugin-pwa (Workbox) |
-| Data | statický `src/data/lessons.json` |
+| Data | statický `src/data/courses.json` |
 
 ## 📇 Formát dat (`src/data/courses.json`)
 
@@ -107,7 +107,7 @@ Každá karta v `lessons` je fakt nebo kvíz:
 
 ## 🔮 Možná rozšíření
 
-Text-to-speech předčítání, video pozadí, kategorie/filtry, admin formulář na tvorbu lekcí, gamifikace (odznaky, série).
+Video pozadí, kategorie/filtry, admin formulář na tvorbu lekcí, gamifikace (odznaky, série).
 
 ## 📄 Licence
 

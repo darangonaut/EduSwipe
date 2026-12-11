@@ -54,10 +54,24 @@ export default function Course({ course, onExit }) {
 
   const handleSlideChange = (swiper) => {
     setCurrentIndex(swiper.activeIndex)
-    const card = deck[swiper.activeIndex]
-    const meta = document.querySelector('meta[name="theme-color"]')
-    if (meta) meta.setAttribute('content', card?.color || '#7c3aed')
+    // Předčítání předchozí karty nemá pokračovat na další
+    if (typeof window !== 'undefined' && 'speechSynthesis' in window) window.speechSynthesis.cancel()
   }
+
+  // Barva lišty prohlížeče podle aktivní karty (i té první, po vstupu do kurzu)
+  const activeColor = deck[currentIndex]?.color || '#7c3aed'
+  useEffect(() => {
+    const meta = document.querySelector('meta[name="theme-color"]')
+    if (meta) meta.setAttribute('content', activeColor)
+  }, [activeColor])
+
+  // Odchod z kurzu ukončí předčítání
+  useEffect(
+    () => () => {
+      if ('speechSynthesis' in window) window.speechSynthesis.cancel()
+    },
+    [],
+  )
 
   const handleAnswer = (id, selected, isCorrect) => {
     setAnswered((prev) => (id in prev ? prev : { ...prev, [id]: { selected, correct: isCorrect } }))
