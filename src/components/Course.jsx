@@ -116,7 +116,7 @@ export default function Course({ course, onExit }) {
         onExit={onExit}
       />
 
-      {currentIndex === 0 && (
+      {currentIndex === 0 && !locked && (
         <div className="pointer-events-none absolute bottom-8 left-0 right-0 z-20 flex flex-col items-center text-ink animate-bounce">
           <span className="text-3xl leading-none">⌃</span>
           <span className="rounded-full bg-veil/20 px-3 py-0.5 text-sm font-medium">Posuň nahoru</span>
