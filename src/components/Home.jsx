@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import courses from '../data/courses.json'
+import { inkVars } from '../utils/ink'
 
 const bestFor = (id) => {
   try {
@@ -54,12 +55,12 @@ export default function Home({ onSelect }) {
                 key={course.id}
                 onClick={() => onSelect(course)}
                 className="home-card flex w-full items-center gap-4 rounded-2xl p-5 text-left shadow-lg transition-transform hover:scale-[1.02] active:scale-95"
-                style={{ backgroundColor: course.color, animationDelay: `${index * 0.06}s` }}
+                style={{ backgroundColor: course.color, color: 'var(--ink)', ...inkVars(course.color), animationDelay: `${index * 0.06}s` }}
               >
                 <span className="text-4xl">{course.emoji}</span>
                 <span className="flex-1">
                   <span className="block text-xl font-bold">{course.title}</span>
-                  <span className="block text-sm text-white/85">
+                  <span className="block text-sm text-ink/85">
                     {course.lessons.length} karet · {quizzes} kvízů
                   </span>
                 </span>

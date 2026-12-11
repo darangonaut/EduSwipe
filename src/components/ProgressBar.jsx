@@ -8,7 +8,7 @@ export default function ProgressBar({ current, total, score = 0, onRestart, onEx
           <button
             onClick={onExit}
             aria-label="Zpět na kurzy"
-            className="text-white/80 text-xl leading-none transition-transform hover:scale-110 active:scale-90"
+            className="text-ink text-xl leading-none transition-transform hover:scale-110 active:scale-90"
           >
             ‹
           </button>
@@ -17,21 +17,21 @@ export default function ProgressBar({ current, total, score = 0, onRestart, onEx
           <button
             onClick={onRestart}
             aria-label="Začít znovu"
-            className="text-white/80 text-lg leading-none transition-transform hover:scale-110 active:scale-90"
+            className="text-ink text-lg leading-none transition-transform hover:scale-110 active:scale-90"
           >
             ↺
           </button>
         )}
-        <div className="flex-1 h-1 bg-white/30 rounded-full overflow-hidden">
+        <div className="flex-1 h-1 bg-ink/30 rounded-full overflow-hidden">
           <div
-            className="h-full bg-white rounded-full transition-all duration-300"
+            className="h-full bg-ink rounded-full transition-all duration-300"
             style={{ width: `${progress}%` }}
           />
         </div>
         {score > 0 && (
-          <span className="text-white text-sm font-semibold">⭐ {score}</span>
+          <span className="text-ink text-sm font-semibold">⭐ {score}</span>
         )}
-        <span className="text-white text-sm font-medium">
+        <span className="text-ink text-sm font-medium">
           {current + 1}/{total}
         </span>
       </div>

@@ -11,7 +11,7 @@ export default function ResultCard({ score, total, best = 0, onRetry, onExit }) 
   else if (ratio >= 0.5) message = 'Skvělá práce!'
 
   return (
-    <div className="relative h-full w-full flex flex-col items-center justify-center px-6 py-10 text-white text-center overflow-hidden bg-gradient-to-br from-violet-600 to-fuchsia-600">
+    <div className="relative h-full w-full flex flex-col items-center justify-center px-6 py-10 text-white text-center overflow-hidden bg-gradient-to-br from-violet-600 to-fuchsia-700">
       <div className="absolute inset-0 bg-gradient-to-b from-white/15 via-transparent to-black/30" />
 
       {perfect && (
@@ -36,11 +36,11 @@ export default function ResultCard({ score, total, best = 0, onRetry, onExit }) 
         <p className="text-2xl mb-2">
           Získal jsi <span className="font-bold">{score}/{total}</span> ⭐
         </p>
-        <p className="text-base text-white/90 mb-2">
+        <p className="text-base mb-2">
           ✅ {score} správně · ❌ {wrong} špatně · {percent} %
         </p>
-        <p className="text-lg text-white/85 mb-3">{message}</p>
-        <p className="text-sm text-white/70 mb-10">
+        <p className="text-lg mb-3">{message}</p>
+        <p className="text-sm mb-10">
           {isRecord ? '🥇 Nový rekord!' : `Nejlepší výsledek: ${displayBest}/${total} ⭐`}
         </p>
 
@@ -54,7 +54,7 @@ export default function ResultCard({ score, total, best = 0, onRetry, onExit }) 
         {onExit && (
           <button
             onClick={onExit}
-            className="mt-4 text-white/80 text-base font-medium underline-offset-4 hover:underline"
+            className="mt-4 text-base font-medium underline-offset-4 hover:underline"
           >
             ‹ Zpět na kurzy
           </button>

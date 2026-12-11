@@ -45,7 +45,7 @@ Pole **kurzů**; každý kurz má metadata a pole karet (`lessons`).
   "id": "vesmir",
   "title": "Vesmír",
   "emoji": "🪐",
-  "color": "#5352ed",
+  "color": "#4d49e4",
   "lessons": [ /* karty níže */ ]
 }
 ```
@@ -62,7 +62,7 @@ Každá karta v `lessons` je fakt nebo kvíz:
   "title": "Vesmír",
   "content": "Slunce tvoří 99,8 % hmotnosti sluneční soustavy.",
   "emoji": "☀️",
-  "color": "#ff4757"
+  "color": "#ff6269"
 }
 ```
 
@@ -78,7 +78,7 @@ Každá karta v `lessons` je fakt nebo kvíz:
   "answer": 1,
   "explanation": "Pluto bylo v roce 2006 přeřazeno mezi trpasličí planety.",
   "emoji": "🪐",
-  "color": "#5352ed"
+  "color": "#4d49e4"
 }
 ```
 
@@ -88,7 +88,7 @@ Každá karta v `lessons` je fakt nebo kvíz:
 | `type` | `"fact"` \| `"quiz"` | obě | Typ karty |
 | `topic` | string | obě | Štítek kategorie (Vesmír, Tělo, Příroda, …) |
 | `emoji` | string | obě | Vizuální kotva karty |
-| `color` | string (hex) | obě | Barva pozadí karty |
+| `color` | string (hex) | obě | Barva pozadí karty; barvu textu (bílá / tmavá) volí `src/utils/ink.js` podle kontrastu. Barva musí mít s jednou z nich kontrast aspoň 4.5:1 (WCAG AA) |
 | `title`, `content` | string | fact | Nadpis a text |
 | `image` | string (URL) | fact | Volitelný obrázek místo emoji |
 | `question`, `options`, `answer`, `explanation` | – | quiz | Otázka, volby, index správné odpovědi, vysvětlení |

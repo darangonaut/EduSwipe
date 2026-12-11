@@ -3,7 +3,7 @@
     "id": "vesmir",
     "title": "Vesmír",
     "emoji": "🪐",
-    "color": "#5352ed",
+    "color": "#4d49e4",
     "lessons": [
       {
         "id": "c1",
@@ -12,7 +12,7 @@
         "title": "Vesmír",
         "content": "Slunce tvoří 99,8 % hmotnosti celé naší sluneční soustavy.",
         "emoji": "☀️",
-        "color": "#ff4757"
+        "color": "#ff6269"
       },
       {
         "id": "c2",
@@ -23,7 +23,7 @@
         "answer": 1,
         "explanation": "Pluto bylo v roce 2006 přeřazeno mezi trpasličí planety.",
         "emoji": "🪐",
-        "color": "#5352ed"
+        "color": "#4d49e4"
       },
       {
         "id": "c10",
@@ -34,7 +34,7 @@
         "answer": 1,
         "explanation": "Jupiter je tak velký, že by se do něj vešlo přes 1300 Zemí.",
         "emoji": "🔭",
-        "color": "#0984e3"
+        "color": "#309bfb"
       }
     ]
   },
@@ -62,7 +62,7 @@
         "title": "Mravenci",
         "content": "Mravenec unese až padesátkrát větší váhu, než sám váží.",
         "emoji": "🐜",
-        "color": "#e84393"
+        "color": "#fe59a6"
       },
       {
         "id": "c8",
@@ -84,7 +84,7 @@
         "answer": 2,
         "explanation": "Chobotnice má 3 srdce a modrou krev!",
         "emoji": "🐙",
-        "color": "#d63031"
+        "color": "#ca2127"
       }
     ]
   },
@@ -112,7 +112,7 @@
         "answer": 1,
         "explanation": "Přibližně 71 % povrchu Země je pokryto vodou.",
         "emoji": "🌊",
-        "color": "#1e90ff"
+        "color": "#3b99ff"
       },
       {
         "id": "c5",
@@ -130,7 +130,7 @@
         "title": "Med",
         "content": "Med se nikdy nezkazí – archeologové našli jedlý med starý přes 3000 let.",
         "emoji": "🍯",
-        "color": "#e1772f"
+        "color": "#e57a33"
       },
       {
         "id": "c11",
@@ -139,7 +139,7 @@
         "title": "Blesk",
         "content": "Blesk je až pětkrát teplejší než povrch Slunce.",
         "emoji": "⚡",
-        "color": "#6c5ce7"
+        "color": "#5d49d3"
       }
     ]
   },
@@ -147,7 +147,7 @@
     "id": "matematika",
     "title": "Matematika",
     "emoji": "🔢",
-    "color": "#8e44ad",
+    "color": "#893fa8",
     "lessons": [
       {
         "id": "m1",
@@ -158,7 +158,7 @@
         "answer": 1,
         "explanation": "7 + 8 = 15.",
         "emoji": "➕",
-        "color": "#0984e3"
+        "color": "#309bfb"
       },
       {
         "id": "m2",
@@ -169,7 +169,7 @@
         "answer": 0,
         "explanation": "6 × 7 = 42.",
         "emoji": "✖️",
-        "color": "#e84393"
+        "color": "#fe59a6"
       },
       {
         "id": "m3",
@@ -178,7 +178,7 @@
         "title": "Nula",
         "content": "Číslo nula vymysleli v Indii – bez něj by neexistovaly počítače!",
         "emoji": "0️⃣",
-        "color": "#636e72"
+        "color": "#555f63"
       },
       {
         "id": "m4",
@@ -189,7 +189,7 @@
         "answer": 0,
         "explanation": "Trojúhelník má 3 strany a 3 vrcholy.",
         "emoji": "🔺",
-        "color": "#d63031"
+        "color": "#ca2127"
       },
       {
         "id": "m5",

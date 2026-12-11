@@ -1,5 +1,16 @@
 @import "tailwindcss";
 
+/* Barva textu a průsvitných podkladů karty – nastavuje inkVars() */
+@theme inline {
+  --color-ink: var(--ink);
+  --color-veil: var(--veil);
+}
+
+:root {
+  --ink: #ffffff;
+  --veil: #000000;
+}
+
 * {
   margin: 0;
   padding: 0;

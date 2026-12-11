@@ -25,6 +25,8 @@ const playTone = (correct) => {
   }
 }
 
+import { inkVars } from '../utils/ink'
+
 export default function QuizCard({ question, options, answer, explanation, emoji, topic, color, initialSelected = null, onAnswer }) {
   const [selected, setSelected] = useState(initialSelected)
   const rootRef = useRef(null)
@@ -58,29 +60,29 @@ export default function QuizCard({ question, options, answer, explanation, emoji
 
   const getButtonStyle = (index) => {
     if (selected === null) {
-      return 'bg-white/20 hover:bg-white/30 hover:scale-[1.02] active:scale-95'
+      return 'bg-veil/20 hover:bg-veil/30 hover:scale-[1.02] active:scale-95'
     }
     if (index === answer) {
-      return 'bg-green-500 shadow-lg scale-[1.02]'
+      return 'bg-green-700 [--ink:#fff] [--veil:#000] shadow-lg scale-[1.02]'
     }
     if (index === selected && index !== answer) {
-      return 'bg-red-500'
+      return 'bg-red-600 [--ink:#fff] [--veil:#000]'
     }
-    return 'bg-white/20 opacity-40'
+    return 'bg-veil/20 opacity-40'
   }
 
   return (
     <div
       ref={rootRef}
-      className="relative h-full w-full flex flex-col items-center justify-center px-6 py-10 text-white text-center overflow-hidden"
-      style={{ backgroundColor: color }}
+      className="relative h-full w-full flex flex-col items-center justify-center px-6 py-10 text-ink text-center overflow-hidden"
+      style={{ backgroundColor: color, ...inkVars(color) }}
     >
       {/* Jemny gradient pre hlbku */}
       <div className="absolute inset-0 bg-gradient-to-b from-white/15 via-transparent to-black/30" />
 
       <div className="card-content relative z-10 flex flex-col items-center w-full max-w-md">
         {topic && (
-          <span className="mb-5 px-3 py-1 rounded-full bg-white/20 text-xs font-semibold uppercase tracking-wide">
+          <span className="mb-5 px-3 py-1 rounded-full bg-veil/20 text-xs font-semibold uppercase tracking-wide">
             {topic}
           </span>
         )}
@@ -94,9 +96,9 @@ export default function QuizCard({ question, options, answer, explanation, emoji
               key={index}
               onClick={() => handleSelect(index)}
               disabled={selected !== null}
-              className={`flex w-full items-center gap-3 py-4 px-5 rounded-2xl text-xl font-semibold transition-all duration-200 ${getButtonStyle(index)}`}
+              className={`flex w-full items-center gap-3 py-4 px-5 rounded-2xl text-ink text-xl font-semibold transition-all duration-200 ${getButtonStyle(index)}`}
             >
-              <span className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-black/20 text-base font-bold">
+              <span className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-veil/25 text-base font-bold">
                 {String.fromCharCode(65 + index)}
               </span>
               <span className="flex-1 text-center">{option}</span>
@@ -110,10 +112,10 @@ export default function QuizCard({ question, options, answer, explanation, emoji
         </p>
 
         {selected === null ? (
-          <p className="mt-8 text-sm text-white/70">Vyber odpověď a pokračuj dál 👆</p>
+          <p className="mt-8 text-sm text-ink">Vyber odpověď a pokračuj dál 👆</p>
         ) : (
-          <div className="mt-8 p-5 bg-white/20 backdrop-blur-sm rounded-2xl" role="status">
-            <p className="text-lg leading-relaxed text-white/95">{explanation}</p>
+          <div className="mt-8 p-5 bg-veil/20 backdrop-blur-sm rounded-2xl" role="status">
+            <p className="text-lg leading-relaxed text-ink/95">{explanation}</p>
           </div>
         )}
       </div>
